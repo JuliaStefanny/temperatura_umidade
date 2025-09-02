@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperatura e Umidade Atual</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container mx-auto p-4 max-w-md">
+        <h1 class="text-3xl font-bold text-center text-white mb-6">Clima Atual em São Paulo</h1>
+        <div class="grid grid-cols-1 gap-4">
+            <div class="weather-card p-6 text-center">
+                <h2 class="text-xl font-semibold mb-4">Temperatura</h2>
+                <div class="temperature text-4xl font-bold mb-2">
+                    <span id="temperature">--</span>°C
+                </div>
+                <p class="text-sm text-gray-600">Atual</p>
+            </div>
+            <div class="weather-card p-6 text-center">
+                <h2 class="text-xl font-semibold mb-4">Umidade</h2>
+                <div class="humidity text-4xl font-bold mb-2">
+                    <span id="humidity">--</span>%
+                </div>
+                <p class="text-sm text-gray-600">Relativa</p>
+            </div>
+        </div>
+        <button id="updateBtn" class="mt-6 bg-white text-blue-600 font-semibold py-2 px-4 rounded-full hover:bg-blue-100 transition duration-300 w-full border-2 border-blue-600">
+            Atualizar Clima
+        </button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
